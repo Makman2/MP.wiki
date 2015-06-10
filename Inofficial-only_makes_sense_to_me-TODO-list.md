@@ -1,3 +1,4 @@
+```java
 // TODO: - Test specific events? I think it's really overhead. At least do this TODO at last^^
 //         TODO IN TODO: look over the implementations again, if they are simple enough, don't
 //         think about testing them, put an Issue for that but with exact the same remark that
@@ -22,3 +23,4 @@
 
 // TODO: - Place the network refresh icon into the menu bar. But it shouldn't be visible in
 // TODO:   turn-on-dialog.
+```
