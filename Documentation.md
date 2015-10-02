@@ -9,6 +9,6 @@ You need to adjust *Other command line arguments* with:
 
 And this is the first compiled documentation (including private field documentation)!
 
-https://www.dropbox.com/s/ymcc9s681kv883d/MP-javadoc.zip?dl=0
+https://www.dropbox.com/s/qkpigttzyimhvqu/MP-javadoc.zip?dl=0
 
 Download it and open *index.html*. Have fun to rummage in there!
